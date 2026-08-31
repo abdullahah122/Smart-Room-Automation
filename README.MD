@@ -83,6 +83,8 @@ The system successfully:
 - Displayed real-time information on the OLED
 - Activated the appropriate LED response based on temperature and room conditions
 
+![Final Prototype](Images/final-prototype.jpg)
+
 ## Future Improvements
 
 - Add Wi-Fi connectivity and a remote dashboard
